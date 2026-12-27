@@ -432,6 +432,7 @@
 - [Cosyra](https://cosyra.com) — iPhone and Android client that runs Claude Code, Codex, and OpenCode in a persistent cloud VM or on your own computer, with file browsing, diff review, and screenshot attachments *(drives Claude Code, Codex, OpenCode)*
 - [Farcall](https://farcall.app/) — Android app with a background service for macOS, Windows and Linux that runs Claude Code, Codex and OpenCode sessions on your own computer, so you can chat with them, approve their commands and move a VS Code or JetBrains chat to your phone and back.
 - [Kimi Code Mobile](https://github.com/huan0111/kimi-code-mobile) — Unofficial Android client for Kimi Code Desktop that groups sessions by project and lets you monitor tasks, approve requests, and continue conversations from your phone.
+- [Weixin Bridge MCP](https://github.com/joinwell52-AI/weixin-bridge) — Use WeChat to continue an existing Codex desktop conversation, queue follow-up instructions and retrieve files from an online PC.
 
 ## IDE & Editor Integrations
 
