@@ -763,6 +763,7 @@
 - [llm-panel](https://github.com/musharna/llm-panel) — Ask several LLMs independently, read every answer in full — parallel judges, anonymized rebuttal round, cost accounting, and a measured recall benchmark *(★ 1, MIT)*
 - [Agent Notifications](https://github.com/777genius/agent-notifications) — Desktop task and attention notifications for Claude Code, Codex CLI, OpenCode, Gemini CLI, Cursor CLI, and Qoder on macOS, Linux, and Windows
 - [MacAwake](https://macawake.cc/) — macOS menu-bar utility that detects local Claude Code and Codex activity and can keep an Apple silicon Mac awake while tasks run, including with the lid closed in Pro.
+- [AI State Dock](https://github.com/51909058-cpu/ai-state-dock) — A Windows desktop companion that shows up to four local coding agents in one room, with speech bubbles for those waiting for input.
 
 ## Model Routers & Account Managers
 
