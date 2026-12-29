@@ -325,6 +325,7 @@
 - [MayPlane](https://github.com/develop-mdv/MayPlane) — Self-hosted web dashboard for running Codex, Claude Code, and OpenCode on connected machines alongside server metrics and service logs
 
 - [CADground](https://github.com/flatlogic/cadground) — Self-hosted 3D workspace that runs Claude Code and other coding agents to inspect scans, take measurements and edit CAD geometry
+- [Wilds](https://github.com/nuance-dev/wilds) — Local 3D world for Claude Code, Codex and OpenCode sessions: each project is an island, each agent a spirit, and the one waiting for you stands up to be answered or stopped
 
 ## Cloud & Hosted Control Planes
 
