@@ -333,6 +333,7 @@
 - [OpenHands](https://github.com/OpenHands/OpenHands) — 🙌 OpenHands: AI-Driven Development *(★ 89.2k, MIT, drives Claude Code, Codex)*
 - [Oz](https://www.warp.dev/oz) — Warp is an agentic development environment, born out of the terminal *(★ 65.2k, AGPL-3.0)*
 - [Scion](https://googlecloudplatform.github.io/scion/) — Experimental host-side CLI + hub (Google Cloud) orchestrating agents in isolated containers with their own worktrees and credentials *(★ 1.7k, Apache-2.0)*
+- [AIHubMix Cloud](https://aihubmix.com/cloud) — Runs Claude Code and Codex on a dedicated Linux cloud host or your own computer, with support for scheduled tasks and GitHub repository imports.
 - [Droid](https://github.com/Factory-AI/factory) — Factory - Agent-Native Software Development *(★ 31, drives Factory Droid)*
 - [Jules](https://jules.google.com) — Google's async coding agent that runs tasks in cloud VMs and opens PRs on your repos
 - [Niteshift](https://niteshift.dev) — Full-stack cloud for coding agents: bring Claude Code, Codex, OpenCode, or Pi, with runtime + verification workflows and dozens of concurrent sessions… *(drives Claude Code, Codex, OpenCode, Pi)*
