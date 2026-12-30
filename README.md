@@ -556,6 +556,7 @@
 - [MutuCode](https://github.com/NeoHotaru/mutucode) — Local visual DAG workbench that orchestrates 17 coding CLIs and APIs with single-node multi-model council debate, mid-run steering, auto-cascade pipelines, and per-node Git worktrees
 - [Relay (yuzhang-zhong)](https://github.com/yuzhang-zhong/Relay) — Local workspace for coordinating coding agents with human approval checkpoints, versioned handoffs and selective task reruns.
 - [Software Factory](https://github.com/agentrail-co/software-factory) — Runs coding agents in separate sandboxes and shows reviewers the proposed commit alongside its offline test results.
+- [BatonLoom](https://github.com/BatonLoom/batonloom) — A local terminal app that coordinates coding agents across different CLIs and subscriptions, with task delegation, checkpoints and cross-CLI handoffs.
 
 ## Agent Loops & Autonomous Runs
 
