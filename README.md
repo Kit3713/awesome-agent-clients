@@ -340,8 +340,10 @@
 - [Scion](https://googlecloudplatform.github.io/scion/) — Experimental host-side CLI + hub (Google Cloud) orchestrating agents in isolated containers with their own worktrees and credentials *(★ 1.7k, Apache-2.0)*
 - [AIHubMix Cloud](https://aihubmix.com/cloud) — Runs Claude Code and Codex on a dedicated Linux cloud host or your own computer, with support for scheduled tasks and GitHub repository imports.
 - [Droid](https://github.com/Factory-AI/factory) — Factory - Agent-Native Software Development *(★ 31, drives Factory Droid)*
+- [Jiro](https://jiro.bot) — Cloud AI engineering teammate by Nori that runs Claude Code or Codex in isolated sandboxes from Slack or the browser with structured planning, TDD, and PR review workflows
 - [Jules](https://jules.google.com) — Google's async coding agent that runs tasks in cloud VMs and opens PRs on your repos
 - [Niteshift](https://niteshift.dev) — Full-stack cloud for coding agents: bring Claude Code, Codex, OpenCode, or Pi, with runtime + verification workflows and dozens of concurrent sessions… *(drives Claude Code, Codex, OpenCode, Pi)*
+- [Nori](https://noriagentic.com) — Cloud platform and control plane for running Claude Code, Codex, Gemini CLI, OpenCode, or any ACP coding agent in isolated sandboxes from Slack, Discord, web, or CLI, with scheduled and webhook automations
 - [Podway](https://podway.io) — Always-on cloud machine that runs Claude Code or Codex, so sessions keep going when the laptop sleeps and can be steered from the Claude mobile app via Remote Control
 - [Polaris](https://plrs.sh/) — Cloud workspace for teams using Claude Code and Codex where designers can point to a spot on a design and ask the agent to change it.
 - [Replit Agent](https://replit.com/agent) — Cloud workspace where Replit's agent builds and deploys full apps from natural language
