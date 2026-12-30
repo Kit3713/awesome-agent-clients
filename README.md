@@ -706,6 +706,7 @@
 - [ccdeck](https://github.com/BarganConstantin/ccdeck) — Local dashboard and TUI for Claude Code and Codex CLI sessions, with live tool events, a queue for sessions requiring input, integrated terminals and account usage tracking.
 - [agent-trace](https://github.com/ertygiq/agent-trace) — Universal CLI for filtering and printing agent session transcripts *(★ 3, MIT)*
 - [clisweave](https://github.com/uhuntu/clisweave) —  *(MIT)*
+- [Runfilm](https://github.com/jsksjosk199-lang/runfilm) — Browser-based player for local Codex and Claude Code logs that exports an offline replay of tool categories and relative timing without prompts, code or paths.
 - [Pocket Screen](https://lp.toybird.com/en/pocket-screen/) — Keeps a read-only view of a Codex or Claude Code conversation on top of other Mac windows when you switch chats
 
 ## Usage, Cost & Quota Monitors
