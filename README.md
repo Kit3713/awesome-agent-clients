@@ -2,7 +2,7 @@
 
 > An exhaustive map of the agent-client ecosystem: the apps, TUIs, dashboards, remotes, orchestrators, and infrastructure that run, watch, and steer AI coding agents like Claude Code, Codex, Gemini CLI, OpenCode, Pi, and more. Curated by [AgentList.io](https://www.agentlist.io).
 
-**967 entries across 23 sections.** Every entry links to its canonical source; GitHub-backed entries carry stars, license, and activity metadata. `📦 archived` means upstream archived the repository; `💤 dormant` means no pushes in over a year. `drives:` lists the agent harnesses a tool wraps when known.
+**968 entries across 23 sections.** Every entry links to its canonical source; GitHub-backed entries carry stars, license, and activity metadata. `📦 archived` means upstream archived the repository; `💤 dormant` means no pushes in over a year. `drives:` lists the agent harnesses a tool wraps when known.
 
 ## Contents
 
@@ -10,7 +10,7 @@
 - [Terminal Multiplexers & Session Managers](#terminal-multiplexers--session-managers) (112)
 - [Web Dashboards & Control Planes](#web-dashboards--control-planes) (46)
 - [Cloud & Hosted Control Planes](#cloud--hosted-control-planes) (8)
-- [Mobile & Remote-Control Clients](#mobile--remote-control-clients) (79)
+- [Mobile & Remote-Control Clients](#mobile--remote-control-clients) (80)
 - [IDE & Editor Integrations](#ide--editor-integrations) (30)
 - [Multi-Agent Swarms & Orchestrators](#multi-agent-swarms--orchestrators) (75)
 - [Agent Loops & Autonomous Runs](#agent-loops--autonomous-runs) (71)
@@ -432,6 +432,7 @@
 - [Cosyra](https://cosyra.com) — iPhone and Android client that runs Claude Code, Codex, and OpenCode in a persistent cloud VM or on your own computer, with file browsing, diff review, and screenshot attachments *(drives Claude Code, Codex, OpenCode)*
 - [Farcall](https://farcall.app/) — Android app with a background service for macOS, Windows and Linux that runs Claude Code, Codex and OpenCode sessions on your own computer, so you can chat with them, approve their commands and move a VS Code or JetBrains chat to your phone and back.
 - [Kimi Code Mobile](https://github.com/huan0111/kimi-code-mobile) — Unofficial Android client for Kimi Code Desktop that groups sessions by project and lets you monitor tasks, approve requests, and continue conversations from your phone.
+- [AI Commander](https://aicommander.dev/) — Closed-source agent for macOS, Windows and Linux that lets an MCP client such as ChatGPT or Claude read Claude Code and Codex sessions on your own computers and send follow-ups
 
 ## IDE & Editor Integrations
 
