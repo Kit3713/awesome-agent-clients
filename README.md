@@ -151,6 +151,7 @@
 - [WorkStep](https://github.com/xzregg/workstep) — Desktop workspace that runs Codex and Claude Code in reusable development workflows and passes artifacts between implementation and review steps
 - [Shabash](https://shaba.sh/) — macOS app that tracks the Claude Code, Codex and Cursor chats you already run, waiting ones first, with a checklist per task and a warning when a teammate's agent changes the same files
 - [Piⁿ](https://github.com/zhexusun10/Pi-n) — Local-first desktop workbench that puts diffs and a terminal beside a Pi session and can run several Pi agents in parallel on a task graph.
+- [Folia for Mac](https://www.foliapad.com/) — Markdown editor that runs agents such as Codex and OpenCode over ACP in a chat pane beside your notes.
 
 ## Terminal Multiplexers & Session Managers
 
